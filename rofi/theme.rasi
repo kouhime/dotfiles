@@ -1,0 +1,124 @@
+
+
+* {
+    black:              #000000;
+    themeee:              #8a5637ff;
+    background:         rgba(0, 0, 0, 0.8); 
+    
+    background-color:   rgba(0, 0, 0, 0); 
+    text-color:         @themeee;
+
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    background-color: @background; 
+    border:           2px;
+    border-color:     @themeee;
+    border-radius:    0px;
+    padding:          16px;
+    width:            50%;
+}
+
+mainbox {
+    border:  0;
+    padding: 0;
+}
+
+message {
+    border:       2px 0px 0px;
+    border-color: @themeee;
+    padding:      10px;
+}
+
+textbox {
+    text-color: @themeee;
+}
+
+listview {
+    fixed-height: 0;
+    border:       2px 0px 0px;
+    border-color: @themeee;
+    spacing:      5px;
+    scrollbar:    false;
+    padding:      10px 0px 0px;
+}
+
+element {
+    border:  0;
+    border-radius: 0px; 
+    padding: 8px;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+}
+
+element.normal.normal {
+    background-color: transparent;
+    text-color:       @themeee;
+}
+
+element.normal.urgent {
+    background-color: transparent;
+    text-color:       @themeee;
+}
+
+element.normal.active {
+    background-color: transparent;
+    text-color:       @themeee;
+}
+
+element.selected.normal {
+    background-color: @themeee;
+    text-color:       white;
+}
+
+element.selected.urgent {
+    background-color: @themeee;
+    text-color:       @black;
+}
+
+element.selected.active {
+    background-color: @themeee;
+    text-color:       @black;
+}
+
+inputbar {
+    spacing:    0;
+    text-color: @themeee;
+    padding:    8px;
+    children:   [ prompt,textbox-prompt-colon,entry,case-indicator ];
+}
+
+case-indicator,
+entry,
+prompt,
+textbox-prompt-colon {
+    spacing:    0;
+    text-color: inherit;
+}
+
+
+
+inputbar {
+    spacing:    0;
+    text-color: @themeee;
+    padding:    8px;
+    children:   [ prompt, entry ];
+}
+
+prompt {
+    enabled:    true;
+    padding:    0 1ch 0 0;
+    text-color: inherit;
+}
+
+entry {
+    spacing:    0;
+    text-color: inherit;
+    horizontal-align: 0; 
+    expand: true;
+}
+
